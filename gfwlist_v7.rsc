@@ -1962,7 +1962,6 @@
     "hyperbeam.com";
     "hyperrate.com";
     "hypothes.is";
-    "hysteria.network";
     "i-scmp.com";
     "i.111666.best";
     "i.lithium.com";
@@ -4442,4 +4441,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4430 domains"
+/log info "GFW domain list updated with 4429 domains"
