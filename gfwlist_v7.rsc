@@ -215,6 +215,9 @@
     "anthonycalzadilla.com";
     "anthropic.auth0.com";
     "anthropic.com";
+    "antigravity-auto-updater-974169037036.us-central1.run.app";
+    "antigravity-unleash.goog";
+    "antigravity.google";
     "antiwave.net";
     "antpool.com";
     "anuneko.com";
@@ -4439,4 +4442,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4427 domains"
+/log info "GFW domain list updated with 4430 domains"
