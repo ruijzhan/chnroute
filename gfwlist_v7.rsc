@@ -4096,6 +4096,7 @@
     "weijingsheng.org";
     "weiming.info";
     "weisuo.ws";
+    "welib.gl";
     "welt.de";
     "wemigrate.org";
     "wengewang.org";
@@ -4445,4 +4446,4 @@
 }
 
 /ip dns cache flush
-/log info "GFW domain list updated with 4433 domains"
+/log info "GFW domain list updated with 4434 domains"
